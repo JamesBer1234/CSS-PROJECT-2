@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Limelight&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root
+{
+    --bg: #fafafa;
+    --btn-color: #0e5a25;
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+body
+{
+    font-family: "Poppins", sans-serif;
+    background-color: var(--bg);
+}
+
+h1, h2, h3, h4, h5, h6
+{
+    font-family: "Limelight", sans-serif;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+ol{
+    margin-left: 24px;
+}
+.container{
+    max-width: 1024px;
+    width: 80%;
+    margin: auto;
+}
+.container h3{
+    text-align: center;
+    margin:65px 0 ;
+}
+/*.....gallery section...*/
+.gallery{
+    margin:15px 0 ;
+}
+.gallery-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card{
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 2px 3px 4px rgba(197, 236, 206, 0.5), -2px -3px -4px rgba(197, 236, 206, 0.5);
+    height: 320px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+    transition: 5s ease;
+}
+
+.card .caption
+{
+   background-color: var(--btn-color);
+   color: #fff;
+   position: absolute;
+   bottom: 0;
+   width: 100%;
+   padding: 15px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   transition: .5s ease;
+   transform: translateY(100%);
+
+}
+.caption a{
+    color: var(--btn-color);
+    background-color: #fff;
+    border-radius: 15px;
+    padding:5px 10px;
+    
+}
+.card:hover img{
+    transform: scale(1.1);
+}
+.card:hover .caption{
+    transform: translateY(0);
+}
+@media (max-width: 500px){
+    .gallery-container
+{
+    grid-template-columns: 1fr;
+}
+}
+.recipes{
+    margin: 55px 0;
+}
+
+.recipe-container{
+    display: grid;
+    gap: 35px;
+
+}
+.recipe{
+    padding: 25px ;
+    border-radius: 25px;
+    border: 2px dashed #000;
+
+}
+.box
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 45px 0;
+}
+
+.boxes
+{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 10px 15px rgba(0,0,0.5);
+    height: 250px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    transition: .5s ease;
+}
+
+.boxes img{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.boxes{
+    font-weight: bold;
+}
+
+.pop-up
+{
+    background-color: aqua;
+    position: absolute;
+    bottom: -100%;
+    width: 100%;
+    left: 0;
+    padding: 10px 0;
+    text-align: center;
+    transition: .5s ease;
+}
+.boxes:hover
+{
+    transform: translateY(-10px);
+}
+
+.boxes:hover .pop-up{
+    bottom: 0;
+}
